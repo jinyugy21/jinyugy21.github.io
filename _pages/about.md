@@ -27,7 +27,7 @@ My research interests are primarily on face video generation, deepfake detection
 
 # 💻 Experience
 - *2022.03 - present*, Algorithm Engineer @ Vision AI Department, [Meituan](https://www.meituan.com/). 
-- *2021.06 - 2021.09*, Research Intern @ [TAJI team](https://yc.alibaba.com/taji#/home), Security Department, Alibaba. \\
+- *2021.06 - 2021.09*, Research Intern @ [TAJI team](https://baike.baidu.com/item/%E5%A1%94%E7%8E%91/55423774), Security Department, Alibaba. \\
   advised by [Yining Lang](https://scholar.google.com/citations?user=b8grj9MAAAAJ), Dr. [Yuan He](https://scholar.google.com/citations?user=cWbXLzgAAAAJ&hl=zh-CN), and Dr. [Hui Xue](https://scholar.google.com/citations?user=lrf-wkQAAAAJ&hl=en).
 - *2020.08 - 2021.06*, Project Student Leader @ Blade team, TEG, [Tencent](https://www.tencent.com/en-us/about.html). \\
    [Rhinoceros Bird Project](https://ur.tencent.com/talent/program), the project theme is analysis of face verification security.
