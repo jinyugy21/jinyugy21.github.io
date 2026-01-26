@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an Algorithm Engineer in the Vision AI Department, Meituan. Before that, I received my M.S. degree from the School of Computer Science and Engineering, Beihang University in 2022, supervised by Prof. [**Xingxing Wei**](https://sites.google.com/site/xingxingwei1988/) and Prof. [**Bo Li**](https://scse.buaa.edu.cn/info/1078/5211.htm).
+I am an Algorithm Engineer in [Waver Team, Bytedance](https://github.com/FoundationVision/Waver). Before that, I was an Algorithm Engineer in Longcat-Video, Meituan. I received my M.S. degree from the School of Computer Science and Engineering, Beihang University in 2022, supervised by Prof. [**Xingxing Wei**](https://sites.google.com/site/xingxingwei1988/) and Prof. [**Bo Li**](https://scse.buaa.edu.cn/info/1078/5211.htm).
 I obtained my B.E. degree from the School of Computer Science at Xidian University in 2019, ranking first among 600 students.
 
 <div style="display:none">
@@ -26,7 +26,7 @@ I was a research intern from June, 2021 to September, 2021 in the [TAJI](https:/
 My current research focuses on the foundation model for video generation. Previously, I worked on portraits video generation, including 2D head generation, face animation, face swapping, and Lip-Sync generation. Earlier in my career, I also worked on the deepfake detection and adversarial machine learning (especially real-world physical attacks on face recognition).   
 
 # 💻 Experience
-- *2022.03 - present*, Algorithm Engineer @ Vision AI Department, [Meituan](https://www.meituan.com/). 
+- *2022.03 - 2025.09*, Algorithm Engineer @ Longcat-Video, [Meituan](https://github.com/meituan-longcat/LongCat-Video). 
 - *2021.06 - 2021.09*, Research Intern @ [TAJI team](https://baike.baidu.com/item/%E5%A1%94%E7%8E%91/55423774), Security Department, Alibaba. \\
   advised by [Yining Lang](https://scholar.google.com/citations?user=b8grj9MAAAAJ), Dr. [Yuan He](https://scholar.google.com/citations?user=cWbXLzgAAAAJ&hl=zh-CN), and Dr. [Hui Xue](https://scholar.google.com/citations?user=lrf-wkQAAAAJ&hl=en).
 - *2020.08 - 2021.06*, Project Student Leader @ Blade team, TEG, [Tencent](https://www.tencent.com/en-us/about.html). \\
