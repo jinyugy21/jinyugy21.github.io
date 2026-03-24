@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Ying Guo"
-description              : "Algorithm Engineer, Meituan"
+description              : "Algorithm Engineer, Bytedance"
 repository               : "jinyugy21/jinyugy21.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -28,7 +28,7 @@ author:
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=xrZHHi4AAAAJ&hl=en&oi=sra"
-  email            : "yingguo@buaa.edu.cn"
+  email            : "guoyinggy21@outlook.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
