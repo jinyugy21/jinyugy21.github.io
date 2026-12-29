@@ -16,43 +16,57 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm a Senior Researcher on the Kling Video team at Kling AI, working on model architecture and pretraining, including **Kling 4.5**. Previously, I was an Algorithm Expert at ByteDance, responsible for pretraining a range of video foundation models about **Waver-AVGen**.
 
-# Experience
+<div id="yg-profile" markdown="0" lang="en">
+  <p class="yg-bio">I’m a Senior Researcher on the Kling Video team at Kling AI, working on model architecture and pretraining, including <strong>Kling 4.5</strong>. Previously, I was an Algorithm Expert at ByteDance, responsible for pretraining a range of video foundation models about <strong>Waver-AVGen</strong>.</p>
+  <h2 id="experience">Experience</h2>
+  <section class="yg-entry">
+    <div class="yg-row">
+      <h3 id="kling-video--kling-ai">Kling Video · Kling AI</h3>
+      <!-- <span class="yg-date">YYYY.MM – Present</span> -->
+    </div>
+    <p class="yg-role">Senior Researcher · Model architecture and pretraining</p>
+    <p><strong>Kling 4.5 Preview</strong> ranked <strong>#1</strong> on both the <a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">Text-to-Video</a> and <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video">Image-to-Video</a> leaderboards from Artificial Analysis (With Audio, December 2026).</p>
+    <!-- TODO: 最近一版里你亲自做的架构改动。Designed [component] to [solve a specific problem]. -->
+    <!-- TODO: 最近一次预训练中可以公开的结果。Changed [training method], improving [metric] from [baseline] to [result] at [comparable budget]. -->
+  </section>
+  <section class="yg-entry">
+    <div class="yg-row">
+      <h3 id="waver--bytedance">Waver · ByteDance</h3>
+      <!-- <span class="yg-date">YYYY.MM – YYYY.MM</span> -->
+    </div>
+    <p class="yg-role">Algorithm Expert · <a href="https://github.com/FoundationVision/Waver">Waver team</a></p>
+    <p>Responsible for pretraining a range of video foundation models about <strong>Waver-AVGen</strong>.</p>
+    <!-- TODO: 补充一项具体的预训练工作及可公开的结果。Developed [method] for [training stage], enabling [capability]. -->
+  </section>
+  <section class="yg-entry">
+    <div class="yg-row">
+      <h3 id="meituan">Meituan</h3>
+      <span class="yg-date">2022.03 – 2025.09</span>
+    </div>
+    <p class="yg-role">Algorithm Engineer · <a href="https://github.com/meituan-longcat/LongCat-Video">LongCat-Video</a></p>
+  </section>
+  <section class="yg-entry">
+    <div class="yg-row">
+      <h3 id="beihang-university">Beihang University</h3>
+      <span class="yg-date">2022</span>
+    </div>
+    <p class="yg-role">M.S., School of Computer Science and Engineering</p>
+    <p>Advisors: Prof. <a href="https://sites.google.com/site/xingxingwei1988/">Xingxing Wei</a> and Prof. <a href="https://scse.buaa.edu.cn/info/1078/5211.htm">Bo Li</a>.</p>
+    <ul class="yg-placements">
+      <li class="yg-row"><span><strong>Research Intern</strong> · <a href="https://yc.alibaba.com/taji#/home">TAJI</a>, Alibaba Security</span><span class="yg-date">2021.06 – 2021.09</span></li>
+      <li class="yg-row"><span><strong>Student Project Lead</strong> · <a href="https://ur.tencent.com/talent/program">Rhinoceros Bird Project</a>, Tencent</span><span class="yg-date">2020.08 – 2021.06</span></li>
+    </ul>
+  </section>
+  <section class="yg-entry">
+    <div class="yg-row">
+      <h3 id="xidian-university">Xidian University</h3>
+      <span class="yg-date">2019</span>
+    </div>
+    <p class="yg-role">B.E., School of Computer Science · Ranked 1st out of 600</p>
+  </section>
+</div>
 
-## Kling Video · Kling AI
-
-**Senior Researcher** · Model architecture and pretraining<!-- TODO: · *YYYY.MM – Present* -->
-
-**Kling 4.5 Preview** ranked **#1** on both the [Text-to-Video](https://artificialanalysis.ai/video/leaderboard/text-to-video) and [Image-to-Video](https://artificialanalysis.ai/video/leaderboard/image-to-video) leaderboards from Artificial Analysis (With Audio, December 2026).
-
-<!-- TODO: 最近一版里你亲自做的架构改动。Designed [component] to [solve a specific problem]. -->
-<!-- TODO: 最近一次预训练中可以公开的结果。Changed [training method], improving [metric] from [baseline] to [result] at [comparable budget]. -->
-
-## Waver · ByteDance
-
-**Algorithm Expert** · [Waver team](https://github.com/FoundationVision/Waver)<!-- TODO: · *YYYY.MM – YYYY.MM* -->
-
-Responsible for pretraining a range of video foundation models about **Waver-AVGen**.
-
-<!-- TODO: 补充一项具体的预训练工作及可公开的结果。Developed [method] for [training stage], enabling [capability]. -->
-
-## Meituan
-
-**Algorithm Engineer** · [LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) · *2022.03 – 2025.09*
-
-## Beihang University
-
-**M.S., School of Computer Science and Engineering** · *2022*
-
-Advisors: Prof. [Xingxing Wei](https://sites.google.com/site/xingxingwei1988/) and Prof. [Bo Li](https://scse.buaa.edu.cn/info/1078/5211.htm).
-
-- **Research Intern** · [TAJI](https://yc.alibaba.com/taji#/home), Alibaba Security · *2021.06 – 2021.09*
-- **Student Project Lead** · [Rhinoceros Bird Project](https://ur.tencent.com/talent/program), Tencent · *2020.08 – 2021.06*
-
-## Xidian University
-
-**B.E., School of Computer Science** · *2019* · Ranked 1st out of 600
 
 # 🔥 News
 - *2025.06*: &nbsp;🎉🎉 One paper on Real-time Interactive Head Generation is accepted to ICCV 2025.
