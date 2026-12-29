@@ -22,29 +22,35 @@ redirect_from:
   <h2 id="experience">Experience</h2>
   <section class="yg-entry">
     <div class="yg-row">
-      <h3 id="kling-video--kling-ai">Kling Video · Kling AI</h3>
+      <div>
+        <h3 id="kling-video--kling-ai">Kling Video · Kling AI</h3>
+        <p class="yg-role">Senior Researcher</p>
+      </div>
       <!-- <span class="yg-date">YYYY.MM – Present</span> -->
     </div>
-    <p class="yg-role">Senior Researcher · Model architecture and Pre-Training</p>
-    <p><strong>Kling 4.5 Preview</strong> ranked <strong>#1</strong> on both the <a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">Text-to-Video</a> and <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video">Image-to-Video</a> leaderboards from Artificial Analysis (With Audio, December 2026).</p>
+    <p>Architecture design and pretraining for video foundation models. <strong>Kling 4.5 Preview</strong> ranked <strong>#1</strong> on both the <a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">Text-to-Video</a> and <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video">Image-to-Video</a> leaderboards from Artificial Analysis (With Audio, December 2026).</p>
     <!-- TODO: 最近一版里你亲自做的架构改动。Designed [component] to [solve a specific problem]. -->
     <!-- TODO: 最近一次预训练中可以公开的结果。Changed [training method], improving [metric] from [baseline] to [result] at [comparable budget]. -->
   </section>
   <section class="yg-entry">
     <div class="yg-row">
-      <h3 id="waver--bytedance">Waver · ByteDance</h3>
+      <div>
+        <h3 id="waver--bytedance"><a href="https://github.com/FoundationVision/Waver"><strong>Waver</strong></a> · ByteDance</h3>
+        <p class="yg-role">Algorithm Expert</p>
+      </div>
       <!-- <span class="yg-date">YYYY.MM – YYYY.MM</span> -->
     </div>
-    <p class="yg-role">Algorithm Expert · <a href="https://github.com/FoundationVision/Waver">Waver team</a></p>
-    <p>Responsible for pretraining a range of video foundation models about <strong>Waver-AVGen</strong>.</p>
+    <p>Responsible for pretraining multiple <strong>Waver-AVGen</strong> models for joint audio and video generation.</p>
     <!-- TODO: 补充一项具体的预训练工作及可公开的结果。Developed [method] for [training stage], enabling [capability]. -->
   </section>
   <section class="yg-entry">
     <div class="yg-row">
-      <h3 id="meituan">Meituan</h3>
+      <div>
+        <h3 id="meituan"><a href="https://github.com/meituan-longcat/LongCat-Video"><strong>LongCat-Video</strong></a> · Meituan</h3>
+        <p class="yg-role">Algorithm Engineer</p>
+      </div>
       <span class="yg-date">2022.03 – 2025.09</span>
     </div>
-    <p class="yg-role">Algorithm Engineer · <a href="https://github.com/meituan-longcat/LongCat-Video">LongCat-Video</a></p>
   </section>
   <section class="yg-entry">
     <div class="yg-row">
@@ -69,12 +75,55 @@ redirect_from:
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 **Kling 4.5 Preview** ranked **#1** on AA’s [Text-to-Video](https://artificialanalysis.ai/video/leaderboard/text-to-video) and [Image-to-Video](https://artificialanalysis.ai/video/leaderboard/image-to-video) leaderboards (with audio).
+- *2026.12*: &nbsp;🎉🎉 Two papers on Moe Architecture and Streaming Generation are accepted to ICLR 2027.
 - *2025.06*: &nbsp;🎉🎉 One paper on Real-time Interactive Head Generation is accepted to ICCV 2025.
 - *2024.03*: &nbsp;🎉🎉 Two papers on Head Generation and Audio-Visual Segmentation are accepted to CVPR 2024.
 - *2023.11*: I will serve as a reviewer for CVPR 2024.
 - *2023.07*: &nbsp;🎉🎉 One paper on deepfake detection is accepted to ICCV 2023. 
 
 # 📝 Publications 
+<div class="paper-box">
+  <div class="paper-box-image"><div><div class="badge">Technical Report</div><img src="images/alive.png" alt="ALIVE audio-video generation" width="80%"></div></div>
+  <div class="paper-box-text" markdown="1">
+[**ALIVE: Animate Your World with Lifelike Audio-Video Generation**](https://arxiv.org/abs/2602.08682)
+
+**<u>Ying Guo</u>**, Qijun Gan, Yifu Zhang, Jinlai Liu, Yifei Hu, Pan Xie, Dongjun Qian, Yu Zhang, Ruiqi Li, Yuqi Zhang, Ruibiao Lu, Xiaofeng Mei, Bo Han, Xiang Yin, Bingyue Peng, Zehuan Yuan
+
+_ByteDance ALIVE Team, February 2026_
+
+📃[**Paper**](https://arxiv.org/pdf/2602.08682)
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="images/alive_moe.png" alt="Mixture-of-Experts for audio-visual diffusion models" width="80%"></div></div>
+  <div class="paper-box-text" markdown="1">
+**Rethinking Mixture-of-Experts for Audio-Visual Diffusion Models**
+
+Yang Yang<sup>#</sup>, **<u>Ying Guo</u><sup>#+</sup>**, Xiangqian Yu, Yifei Hu, Dongjun Qian, Boxi Wu, Ke Hu, Tianjiu Yin
+
+_International Conference on Learning Representations (**ICLR 2027**)_
+
+(# denotes co-first authorship; + denotes the project lead)
+
+<!-- TODO: Add the public paper link when available. -->
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="images/alive-avater.png" alt="Alive-Avatar streaming audio-video generation" width="80%"></div></div>
+  <div class="paper-box-text" markdown="1">
+**Alive-Avatar: Streaming Audio-Video Avatar Generation with Persistent Identity**
+
+Dongjun Qian, Linwei Dong, Yi Liu, Yifei Hu, Xindi Shang, Junqing Lin, **<u>Ying Guo</u>**, Jinlai Liu, Ke Hu, Tianjiu Yin
+
+_International Conference on Learning Representations (**ICLR 2027**)_
+
+<!-- TODO: Add the public paper link when available. -->
+  </div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2022</div><img src='images/advsticker2.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Adversarial sticker: A stealthy attack method in the physical world]((https://arxiv.org/abs/2104.06728))
