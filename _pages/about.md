@@ -75,7 +75,7 @@ redirect_from:
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉 **Kling 4.5 Preview** ranked **#1** on AA’s [Text-to-Video](https://artificialanalysis.ai/video/leaderboard/text-to-video) and [Image-to-Video](https://artificialanalysis.ai/video/leaderboard/image-to-video) leaderboards (with audio).
+- *2026.12*: &nbsp;🎉🎉 **Kling 4.5 Preview** ranked **#1** on AA’s [Text-to-Video](https://artificialanalysis.ai/video/leaderboard/text-to-video) and [Image-to-Video](https://artificialanalysis.ai/video/leaderboard/image-to-video) leaderboards (with audio).
 - *2026.12*: &nbsp;🎉🎉 Two papers on Moe Architecture and Streaming Generation are accepted to ICLR 2027.
 - *2025.06*: &nbsp;🎉🎉 One paper on Real-time Interactive Head Generation is accepted to ICCV 2025.
 - *2024.03*: &nbsp;🎉🎉 Two papers on Head Generation and Audio-Visual Segmentation are accepted to CVPR 2024.
