@@ -16,21 +16,43 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an Algorithm Engineer in [Waver Team, Bytedance](https://github.com/FoundationVision/Waver). Before that, I was an Algorithm Engineer in Longcat-Video, Meituan. I received my M.S. degree from the School of Computer Science and Engineering, Beihang University in 2022, supervised by Prof. [**Xingxing Wei**](https://sites.google.com/site/xingxingwei1988/) and Prof. [**Bo Li**](https://scse.buaa.edu.cn/info/1078/5211.htm).
-I obtained my B.E. degree from the School of Computer Science at Xidian University in 2019, ranking first among 600 students.
+I'm a Senior Researcher on the Kling Video team at Kling AI, working on model architecture and pretraining, including **Kling 4.5**. Previously, I was an Algorithm Expert at ByteDance, responsible for pretraining a range of video foundation models about **Waver-AVGen**.
 
-<div style="display:none">
-I was a research intern from June, 2021 to September, 2021 in the [TAJI](https://yc.alibaba.com/taji#/home) team of Alibaba Security Department, advised by [Yining Lang](https://scholar.google.com/citations?user=b8grj9MAAAAJ), [Dr. Yuan He](https://scholar.google.com/citations?user=cWbXLzgAAAAJ&hl=zh-CN), and [Dr. Hui Xue](https://scholar.google.com/citations?user=lrf-wkQAAAAJ&hl=en). From August, 2020 to June, 2021, I was the project student leader of [Rhinoceros Bird Project](https://ur.tencent.com/talent/program) of Tencent.
-</div>
+# Experience
 
-My current research focuses on the foundation model for video generation. Previously, I worked on portraits video generation, including 2D head generation, face animation, face swapping, and Lip-Sync generation. Earlier in my career, I also worked on the deepfake detection and adversarial machine learning (especially real-world physical attacks on face recognition).   
+## Kling Video · Kling AI
 
-# 💻 Experience
-- *2022.03 - 2025.09*, Algorithm Engineer @ Longcat-Video, [Meituan](https://github.com/meituan-longcat/LongCat-Video). 
-- *2021.06 - 2021.09*, Research Intern @ [TAJI team](https://baike.baidu.com/item/%E5%A1%94%E7%8E%91/55423774), Security Department, Alibaba. \\
-  advised by [Yining Lang](https://scholar.google.com/citations?user=b8grj9MAAAAJ), Dr. [Yuan He](https://scholar.google.com/citations?user=cWbXLzgAAAAJ&hl=zh-CN), and Dr. [Hui Xue](https://scholar.google.com/citations?user=lrf-wkQAAAAJ&hl=en).
-- *2020.08 - 2021.06*, Project Student Leader @ Blade team, TEG, [Tencent](https://www.tencent.com/en-us/about.html). \\
-   [Rhinoceros Bird Project](https://ur.tencent.com/talent/program), the project theme is analysis of face verification security.
+**Senior Researcher** · Model architecture and pretraining<!-- TODO: · *YYYY.MM – Present* -->
+
+**Kling 4.5 Preview** ranked **#1** on both the [Text-to-Video](https://artificialanalysis.ai/video/leaderboard/text-to-video) and [Image-to-Video](https://artificialanalysis.ai/video/leaderboard/image-to-video) leaderboards from Artificial Analysis (With Audio, December 2026).
+
+<!-- TODO: 最近一版里你亲自做的架构改动。Designed [component] to [solve a specific problem]. -->
+<!-- TODO: 最近一次预训练中可以公开的结果。Changed [training method], improving [metric] from [baseline] to [result] at [comparable budget]. -->
+
+## Waver · ByteDance
+
+**Algorithm Expert** · [Waver team](https://github.com/FoundationVision/Waver)<!-- TODO: · *YYYY.MM – YYYY.MM* -->
+
+Responsible for pretraining a range of video foundation models about **Waver-AVGen**.
+
+<!-- TODO: 补充一项具体的预训练工作及可公开的结果。Developed [method] for [training stage], enabling [capability]. -->
+
+## Meituan
+
+**Algorithm Engineer** · [LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) · *2022.03 – 2025.09*
+
+## Beihang University
+
+**M.S., School of Computer Science and Engineering** · *2022*
+
+Advisors: Prof. [Xingxing Wei](https://sites.google.com/site/xingxingwei1988/) and Prof. [Bo Li](https://scse.buaa.edu.cn/info/1078/5211.htm).
+
+- **Research Intern** · [TAJI](https://yc.alibaba.com/taji#/home), Alibaba Security · *2021.06 – 2021.09*
+- **Student Project Lead** · [Rhinoceros Bird Project](https://ur.tencent.com/talent/program), Tencent · *2020.08 – 2021.06*
+
+## Xidian University
+
+**B.E., School of Computer Science** · *2019* · Ranked 1st out of 600
 
 # 🔥 News
 - *2025.06*: &nbsp;🎉🎉 One paper on Real-time Interactive Head Generation is accepted to ICCV 2025.
