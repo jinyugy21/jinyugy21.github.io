@@ -18,14 +18,14 @@ redirect_from:
 
 
 <div id="yg-profile" markdown="0" lang="en">
-  <p class="yg-bio">I’m a Senior Researcher on the Kling Video team at Kling AI, working on model architecture and pretraining, including <strong>Kling 4.5</strong>. Previously, I was an Algorithm Expert at ByteDance, responsible for pretraining a range of video foundation models about <strong>Waver-AVGen</strong>.</p>
+  <p class="yg-bio">I’m a Senior Researcher on the Kling Video team at Kling AI, working on model architecture and Pre-Training for video generation foundation models, including <strong>Kling 4.5</strong>. Previously, I was an Algorithm Expert at ByteDance, responsible for pretraining a series of video foundation models for <strong>Waver-AVGen</strong>.</p>
   <h2 id="experience">Experience</h2>
   <section class="yg-entry">
     <div class="yg-row">
       <h3 id="kling-video--kling-ai">Kling Video · Kling AI</h3>
       <!-- <span class="yg-date">YYYY.MM – Present</span> -->
     </div>
-    <p class="yg-role">Senior Researcher · Model architecture and pretraining</p>
+    <p class="yg-role">Senior Researcher · Model architecture and Pre-Training</p>
     <p><strong>Kling 4.5 Preview</strong> ranked <strong>#1</strong> on both the <a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">Text-to-Video</a> and <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video">Image-to-Video</a> leaderboards from Artificial Analysis (With Audio, December 2026).</p>
     <!-- TODO: 最近一版里你亲自做的架构改动。Designed [component] to [solve a specific problem]. -->
     <!-- TODO: 最近一次预训练中可以公开的结果。Changed [training method], improving [metric] from [baseline] to [result] at [comparable budget]. -->
@@ -55,7 +55,7 @@ redirect_from:
     <p>Advisors: Prof. <a href="https://sites.google.com/site/xingxingwei1988/">Xingxing Wei</a> and Prof. <a href="https://scse.buaa.edu.cn/info/1078/5211.htm">Bo Li</a>.</p>
     <ul class="yg-placements">
       <li class="yg-row"><span><strong>Research Intern</strong> · <a href="https://yc.alibaba.com/taji#/home">TAJI</a>, Alibaba Security</span><span class="yg-date">2021.06 – 2021.09</span></li>
-      <li class="yg-row"><span><strong>Student Project Lead</strong> · <a href="https://ur.tencent.com/talent/program">Rhinoceros Bird Project</a>, Tencent</span><span class="yg-date">2020.08 – 2021.06</span></li>
+      <li class="yg-row"><span><strong>Research Intern</strong> · <a href="https://ur.tencent.com/talent/program">Rhinoceros Bird Project</a>, Tencent</span><span class="yg-date">2020.08 – 2021.06</span></li>
     </ul>
   </section>
   <section class="yg-entry">
